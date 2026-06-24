@@ -1,0 +1,126 @@
+lib/
+├── core/
+│   ├── constants/
+│   │   ├── api_endpoints.dart
+│   │   ├── app_colors.dart
+│   │   ├── app_strings.dart
+│   │   └── constants.dart
+│   ├── network/
+│   │   ├── api_error.dart
+│   │   ├── api_exception.dart
+│   │   ├── api_service.dart
+│   │   └── dio_client.dart
+│   ├── services/
+│   │   ├── firebase_service.dart
+│   │   ├── location_service.dart
+│   │   └── pref_service.dart
+│   ├── utils/
+│       ├── pref_helper.dart
+│       └── validator.dart
+├── features/
+│   ├── auth/
+│   │   ├── logic/
+│   │   │   ├── auth_cubit.dart
+│   │   │   └── auth_state.dart
+│   │   ├── model/
+│   │   │   └── user_model.dart
+│   │   ├── repository/
+│   │   │   └── auth_repository.dart
+│   │   ├── views/
+│   │   │   ├── login_view.dart
+│   │   │   └── otp_view.dart
+│   │   ├── widgets/
+│   ├── emergency/
+│   │   ├── logic/
+│   │   │   ├── emergency_cubit.dart
+│   │   │   └── emergency_state.dart
+│   │   ├── model/
+│   │   │   └── emergency_request_model.dart
+│   │   ├── repository/
+│   │   │   └── emergency_repository.dart
+│   │   ├── view/
+│   │       ├── emergency_details_view.dart
+│   │       ├── emergency_map_view.dart
+│   │       ├── emergency_payment_view.dart
+│   │       ├── emergency_providers_view.dart
+│   │       └── emergency_searching_view.dart
+│   ├── home/
+│   │   ├── data/
+│   │   │   ├── tow_provider_data.dart
+│   │   │   └── tow_provider_model.dart
+│   │   ├── logic/
+│   │   ├── views/
+│   │   │   ├── company_details_view.dart
+│   │   │   └── user_home_view.dart
+│   │   ├── widgets/
+│   │       ├── company_card.dart
+│   │       ├── home_header.dart
+│   │       ├── tow_filter_chips.dart
+│   │       └── tow_services_grid.dart
+│   ├── onbording/
+│   │   ├── view/
+│   │       └── onbording_view.dart
+│   ├── orders/
+│   │   ├── logic/
+│   │   │   ├── orders_cubit.dart
+│   │   │   └── orders_state.dart
+│   │   ├── model/
+│   │   │   └── tow_order_model.dart
+│   │   ├── view/
+│   │   │   ├── order_details_content.dart
+│   │   │   ├── order_details_view.dart
+│   │   │   └── orders_view.dart
+│   │   ├── widgets/
+│   │       ├── order_card.dart
+│   │       └── status_chip.dart
+│   ├── profile/
+│   │   ├── view/
+│   │   │   ├── edit_profile_view.dart
+│   │   │   ├── profile_view.dart
+│   │   │   ├── support_view.dart
+│   │   │   └── wallet_view.dart
+│   │   ├── widgets/
+│   ├── request_tow/
+│   │   ├── logic/
+│   │   │   ├── tow_cubit.dart
+│   │   │   └── tow_state.dart
+│   │   ├── model/
+│   │   │   └── truck_type_model.dart
+│   │   ├── view/
+│   │   │   ├── booking_truck_dialog.dart
+│   │   │   └── choose_truck_type_view.dart
+│   │   ├── widgets/
+│   │       ├── action_card.dart
+│   │       ├── date_time_picker_card.dart
+│   │       ├── header_hint.dart
+│   │       ├── location_picker_card.dart
+│   │       ├── order_summary_card.dart
+│   │       ├── section_title.dart
+│   │       ├── summary_card.dart
+│   │       ├── truck_item_card.dart
+│   │       └── truck_type_card.dart
+│   ├── tracking/
+│   │   ├── view/
+│   │   │   ├── driver_info_view.dart
+│   │   │   └── tracking_view.dart
+│   │   ├── widgets/
+│   │       ├── driver_info_card.dart
+│   │       ├── live_map.dart
+│   │       └── status_timeline.dart
+│   └── map_selection_location_view.dart
+├── root/
+│   ├── logic/
+│   │   ├── root_cubit.dart
+│   │   └── root_state.dart
+│   ├── view/
+│   │   └── root.dart
+│   ├── widgets/
+│       └── glass_nav_bar.dart
+├── shared/
+│   ├── custom_button.dart
+│   ├── custom_snack.dart
+│   ├── custom_text.dart
+│   └── custom_txtfield.dart
+├── firebase_options.dart
+├── main.dart
+└── place_suggestion.dart

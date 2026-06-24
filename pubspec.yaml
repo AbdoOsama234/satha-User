@@ -1,0 +1,65 @@
+name: satha_user
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_auth: ^6.1.4
+  firebase_core: ^4.3.0
+  salomon_bottom_bar: ^3.3.2
+
+  cupertino_icons: ^1.0.8
+  gap: ^3.0.1
+  flutter_localization: ^0.3.3
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  google_maps_flutter: ^2.6.0
+  geocoding: ^2.2.0
+  geolocator: ^10.1.0
+  flutter_google_places_sdk: ^0.3.3
+  easy_localization: ^3.0.8
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/slider/slide1.png
+    - assets/slider/slide2.png
+    - assets/slider/slide3.png
+    - assets/translations/
+
+
+
+  # ✅ الخط العربي (Cairo)
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Cairo-ExtraBold.ttf
+          weight: 800
+
